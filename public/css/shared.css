@@ -21,3 +21,12 @@
     --color-accent: var(--teal-300);
     --color-selection: var(--teal-100);
 }
+
+#navbar {
+    height: 10%;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    gap: 10rem;
+}
