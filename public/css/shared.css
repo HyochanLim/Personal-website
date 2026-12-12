@@ -1,0 +1,23 @@
+:root {
+    /* Palette */
+    --teal-50: #E8FFFB;
+    --teal-100: #A6F4EA;
+    --teal-300: #34DCC7;
+    --teal-500: #00B3A6;
+    --teal-700: #007E7A;
+    --teal-900: #004D4D;
+
+    /* Background and text */
+    --color-bg: var(--teal-50);
+    --color-bg-highlight: var(--teal-100);
+    --color-text: #192B2A;
+    --color-text-secondary: #405957;
+    --color-heading: var(--teal-900);
+
+    /* Links and accents */
+    --color-link: var(--teal-700);
+    --color-link-hover: var(--teal-900);
+    --color-border: var(--teal-500);
+    --color-accent: var(--teal-300);
+    --color-selection: var(--teal-100);
+}
